@@ -1,0 +1,162 @@
+[
+    {
+        "id": "q01",
+        "type": "factual",
+        "question": "According to the paper on contested discourses in Ecuador, what types of knowledge are combined and used discursively?",
+        "expected_mention": "epistemic, technical, and anecdotal",
+        "answer": "According to the paper, the types of knowledge that are combined and used discursively include epistemic, technical, and anecdotal knowledge. These forms of knowledge are mobilized by claim-makers within the socio-environmental conflict concerning copper extraction in Ecuador's Intag valley cloud-forest (Buchanan, 2013).",
+        "chunks_used": 5
+    },
+    {
+        "id": "q02",
+        "type": "factual",
+        "question": "What is the EJAtlas according to Martinez-Alier?",
+        "expected_mention": "Global Atlas of Environmental Justice",
+        "answer": "The EJAtlas, as described by Martinez-Alier (2023), is an inventory that documents socio-environmental conflicts around the world, specifically focusing on environmental justice issues. It began its public journey in 2014 with 920 entries and has since expanded to approximately 3,700 entries, representing a significant sample of tens of thousands of conflicts. The EJAtlas classifies these conflicts into ten main categories, including nuclear energy, fossil fuels, waste management, and water management, among others. Each entry provides detailed information about the conflict, including its description, sources, social actors involved, forms of mobilization, outcomes, and visual documentation (Martinez-Alier, 2023). The EJAtlas serves as a resource for environmental activism, journalism, academic research, and education in various socio-environmental sciences (Martinez-Alier, 2023). \n\nReferences:\nMartinez-Alier, J. (2023). Environmental conflicts and the making of world movements for environmental justice. Economia Politica, 40, 765\u2013779.",
+        "chunks_used": 5
+    },
+    {
+        "id": "q03",
+        "type": "factual",
+        "question": "Which three South American countries make up the 'lithium triangle'?",
+        "expected_mention": "Chile, Argentina and Bolivia",
+        "answer": "The three South American countries that make up the 'lithium triangle' are Bolivia, Argentina, and Chile (Giglio, 2021).",
+        "chunks_used": 5
+    },
+    {
+        "id": "q04",
+        "type": "factual",
+        "question": "What framework was used to systematically gather insights regarding the energy transition paradox in lithium mining?",
+        "expected_mention": "STEEP framework",
+        "answer": "The framework used to systematically gather insights regarding the energy transition paradox in lithium mining is the fuzzy cognitive map (FCM) method. This method allows for the exploration of complex environmental problems by capturing interactions between different concepts involved in the system, thereby providing a holistic overview of the socio-environmental impacts of lithium extraction (Wolters & Brusselaers, 2024). The FCM technique was employed in conjunction with scenario planning to assess various future scenarios and understand the implications of different developments and policy decisions on lithium extraction's impact on communities and nature in Europe (Wolters & Brusselaers, 2024).",
+        "chunks_used": 5
+    },
+    {
+        "id": "q05",
+        "type": "factual",
+        "question": "According to the study in Guanajuato, Mexico, what is a key alternative governance strategy that emerges as a response to water challenges?",
+        "expected_mention": "community resistance",
+        "answer": "A key alternative governance strategy that emerges as a response to water challenges in Guanajuato, Mexico, is the implementation of participatory governance models. The study emphasizes the importance of integrating marginalized voices into decision-making processes to address water inequities. This approach advocates for greater transparency, adaptive governance reforms, and the involvement of local communities in water management, which can help bridge the gap between urban and rural stakeholders and promote equity and sustainability in water resource allocation (Nava, 2025). \n\nReference:\nNava, L. F. (2025). Bridging Governance Gaps: A Political Ecology Analysis of Water Challenges in Guanajuato, Mexico. Sustainability, 17, 3245. https://doi.org/10.3390/su17073245",
+        "chunks_used": 5
+    },
+    {
+        "id": "q06",
+        "type": "analytical",
+        "question": "How does 'prior consultation' relate to governance capture in the global mining industry according to Gamu and Soendergaard?",
+        "expected_mention": "captured by mining interests",
+        "answer": "According to Gamu and Soendergaard (2024), 'prior consultation' is intended to mitigate socio-environmental conflict by creating democratic spaces for local communities to influence decisions regarding mining projects. However, the authors argue that this regime has become 'captured' by mining interests. This governance capture is evidenced by the introduction of 'market-enabling' procedures that restrict communities' ability to exercise self-determination and effectively participate in decision-making processes. The authors contend that the procedural landscape has been skewed in favor of corporate and state interests, making it increasingly difficult for grassroots actors to influence project licensing outcomes. Consequently, local communities often find themselves with limited options, sometimes resorting to protests, which can entail significant risks (Gamu & Soendergaard, 2024).\n\nReference:\nGamu, J. K., & Soendergaard, N. (2024). Governance capture and socio-environmental conflict: a critical political economy of the global mining industry's prior consultation regime. *Review of International Political Economy*, 31(3), 880-904. https://doi.org/10.1080/09692290.2023.2265976",
+        "chunks_used": 5
+    },
+    {
+        "id": "q07",
+        "type": "analytical",
+        "question": "What role does 'green militarisation' play in the politics of forest governance in Mukogodo, Kenya?",
+        "expected_mention": "weaponised resource management",
+        "answer": "In the context of Mukogodo, Kenya, 'green militarisation' plays a significant role in the politics of forest governance by exacerbating contestations over authority and resource management. The term refers to the increasing use of military or paramilitary approaches in environmental conservation efforts, which can lead to the weaponisation of resource management regimes. This militarised approach contributes to tensions between different social groups, as some communities gain secure access to forest resources while others are excluded or marginalized. The presence of armed community rangers, for instance, has been noted to restrict access for certain groups, such as the Samburu pastoralists, thereby complicating traditional negotiation mechanisms for resource access during times of environmental stress, such as droughts (Muok et al., 2021). Overall, green militarisation contributes to a governance regime that is less flexible and cooperative, undermining practices critical for the resilience of pastoral systems in a changing climate (Muok et al., 2021). \n\nReference:\nMuok, B. O., Mosberg, M., Eriksen, S. E. H., & Ong'ech, D. O. (2021). The politics of forest governance in a changing climate: Political reforms, conflict and socio-environmental changes in Laikipia, Kenya. *Forest Policy and Economics, 132*, 102590. https://doi.org/10.1016/j.forpol.2021.102590",
+        "chunks_used": 5
+    },
+    {
+        "id": "q08",
+        "type": "analytical",
+        "question": "In the context of the mining sector in Mexico, what demonstrates the inability of the state according to Camacho-Garza et al.?",
+        "expected_mention": "human rights transgressions",
+        "answer": "According to Camacho-Garza et al. (2022), the inability of the state in the context of the mining sector in Mexico is demonstrated by several factors, including the weak legal frameworks and difficulties in their implementation and enforcement, which favor the violation of human rights (HR). The government attracts foreign investment through deregulation and tax exemptions, while mining companies operate with impunity and opacity, leading to the deterioration of labor conditions and negative impacts on local populations. Additionally, the lack of effective mining legislation covering penalties contributes to the ongoing socio-environmental conflicts (SECs) and the non-compliance with sustainable development goals (Camacho-Garza et al., 2022). \n\nReference:\nCamacho-Garza, A., Acevedo-Sandoval, O. A., Otazo-S\u00e1nchez, E. M., Roman-Guti\u00e9rrez, A. D., & Prieto-Garc\u00eda, F. (2022). Human Rights and Socio-Environmental Conflicts of Mining in Mexico: A Systematic Review. *Sustainability*, 14(769).",
+        "chunks_used": 5
+    },
+    {
+        "id": "q09",
+        "type": "analytical",
+        "question": "Why is artisanal small-scale gold mining (ASGM) considered paradoxical in Southeastern Peru?",
+        "expected_mention": "poses threats to biodiversity while economically supporting lower social-economic backgrounds",
+        "answer": "Artisanal small-scale gold mining (ASGM) in Southeastern Peru is considered paradoxical due to the conflicting dynamics between its economic benefits and the significant environmental and social costs it incurs. On one hand, ASGM serves as a primary source of livelihood for many local communities, providing substantial economic returns and boosting the socio-economic status of families involved in the activity (Cuya et al., 2021). This economic exploitation has led to the emergence of a new class of entrepreneurs with considerable political influence (Cort\u00e9s-McPherson, 2019).\n\nConversely, ASGM poses severe threats to the environment and public health. The mining activities contribute to habitat degradation, water and air pollution, and significant emissions of mercury, which adversely affect both the local ecosystems and the health of miners and surrounding communities (Cuya et al., 2021; Mestanza-Ram\u00f3n et al., 2022). Moreover, the informal nature of most ASGM operations, which can reach up to 90% of miners, exacerbates these issues by circumventing regulations and environmental protections (Cuya et al., 2021). This duality creates a complex situation where the economic benefits of ASGM are often overshadowed by its detrimental impacts on health and the environment, leading to conflicts between economic returns and conservation efforts (Cuya et al., 2021). \n\nThus, the paradox lies in the fact that while ASGM provides essential economic opportunities for local populations, it simultaneously threatens their health and the sustainability of their natural resources.",
+        "chunks_used": 5
+    },
+    {
+        "id": "q10",
+        "type": "analytical",
+        "question": "How does the paper on Grasberg mine characterize the role of the Indonesian state in relation to corporate interests?",
+        "expected_mention": "aligned with corporate interests",
+        "answer": "The paper characterizes the role of the Indonesian state as one that strategically selects certain strategies and actors aligned with corporate interests while abdicating key developmental responsibilities. This has resulted in local communities being left with limited political spaces to seek redress for losses related to land, livelihood, and environmental harm. The state acts as a mediator for local grievances but has primarily favored corporate interests, thereby allowing corporations to manage local disputes without addressing the root causes of conflict. Consequently, the plural corporate social responsibility (CSR) schemes established by the mine's corporation have proven insufficient to alleviate local conflicts (Blesia, Hatcher, & Ratuva, 2026).",
+        "chunks_used": 5
+    },
+    {
+        "id": "q11",
+        "type": "synthesis",
+        "question": "Across the papers on extractivism in Latin America, what are the common themes regarding the role of the state?",
+        "expected_mention": "state inability, alignment with corporate interests",
+        "answer": "The common themes regarding the role of the state in the context of extractivism in Latin America, as discussed in the provided papers, include:\n\n1. **Increased State Presence**: Latin American governments have developed innovative extractive governance models that increase state involvement in the control and exploitation of natural resources. This shift has led to a greater assertion of state ownership over resources, often justified by the need to capture surpluses from extractivism to finance social programs (Acosta, 2011; Gudynas, 2009).\n\n2. **Political Justifications for Extractivism**: Governments, regardless of their ideological stance, tend to defend extractivism as essential for national economic growth and social welfare. They often argue that certain areas can be designated as \"sacrifice zones\" to benefit the broader population, despite the negative environmental and social impacts on local communities (INDH, 2014; Perreault & Valdivia, 2010).\n\n3. **Externalization of Costs**: The state often facilitates a model of extractivism that externalizes social and environmental costs, leading to conflicts at the local level. This approach results in the degradation of ecosystems and violations of human rights, as the benefits of extractivism are not equitably distributed (Alimonda & Escobar, 2011).\n\n4. **Manipulation of Environmental Controls**: To enhance state extraction, some governments have been known to relax environmental regulations, which can exacerbate the negative impacts of extractivism on local communities and ecosystems (Bebbington & Bebbington, 2011).\n\n5. **Contradictory Outcomes**: Despite the stated goals of reducing poverty and inequality through extractivism, the reality often shows that local communities do not experience significant improvements in their socio-economic conditions. The relationship between extractive revenues and social program funding is often tenuous and misleading (Machado et al., 2011).\n\nOverall, the state's role in Latin American extractivism is characterized by a complex interplay of increased control, political justification for environmental sacrifice, and the externalization of costs, leading to significant socio-environmental conflicts (Smart, 2020). \n\nReferences:\nSmart, S. (2020). The political economy of Latin American conflicts over mining extractivism. *The Extractive Industries and Society*.",
+        "chunks_used": 5
+    },
+    {
+        "id": "q12",
+        "type": "synthesis",
+        "question": "How do different authors propose transforming conflict into cooperation in environmental governance?",
+        "expected_mention": "collaborative governance, social network analysis",
+        "answer": "Different authors propose transforming conflict into cooperation in environmental governance through various mechanisms. For instance, Bodin et al. (2020) highlight that conflict can serve as a constructive element, allowing actors to redefine their positions and move towards unplanned scenarios. They argue that processes of conflict and cooperation often work in tandem, suggesting that understanding the dynamics of both can facilitate better governance outcomes. Specifically, they note that actors' choices of collaboration partners are often influenced by existing conflicts, indicating that recognizing and addressing these conflicts can lead to more effective cooperation (Bodin, Mancilla Garc\u00eda, & Robins, 2020).\n\nAdditionally, Krampe (2017) discusses the potential of environmental cooperation to facilitate peace by altering the strategic climate and influencing cost-benefit calculations of states, making conflict less appealing. He emphasizes the importance of disseminating new transnational norms to strengthen governance and promote cooperation, particularly in fragile states where water governance is concerned (Krampe, 2017).\n\nOverall, both sets of authors suggest that acknowledging and strategically engaging with conflicts can lead to pathways for cooperation in environmental governance. \n\nReferences:\nBodin, \u00d6., Mancilla Garc\u00eda, M., & Robins, G. (2020). Reconciling Conflict and Cooperation in Environmental Governance: A Social Network Perspective. Annu. Rev. Environ. Resour. 2020.45. \n\nKrampe, F. (2017). Toward Sustainable Peace: A New Research Agenda for Post-Conflict Natural Resource Management.",
+        "chunks_used": 5
+    },
+    {
+        "id": "q13",
+        "type": "synthesis",
+        "question": "Based on the provided papers, what are the primary socio-environmental impacts associated with mining activities?",
+        "expected_mention": "water contamination, deforestation, human rights violations",
+        "answer": "The primary socio-environmental impacts associated with mining activities, as identified in the provided papers, include:\n\n1. **Environmental Degradation**: Mining activities lead to significant environmental harm, including deforestation, habitat destruction, and pollution of water bodies with contaminants such as mercury (Cuya et al., 2021). The degradation of local ecosystems and biodiversity is a notable consequence of both artisanal small-scale gold mining (ASGM) and larger mining operations (Mestanza-Ram\u00f3n et al., 2022; Cuya et al., 2021).\n\n2. **Water and Soil Contamination**: Mining processes often result in water and soil pollution, which adversely affects local communities and ecosystems. Specifically, water contamination from mining activities has been highlighted as a major concern, with reports of polluted rivers and aquatic systems (Cuya et al., 2021; Wolters & Brusselaers, 2024).\n\n3. **Social Conflict and Displacement**: The expansion of mining operations frequently leads to socio-environmental conflicts, particularly in marginalized communities. This includes displacement of local populations and increased social unrest, as communities resist the negative impacts of mining on their livelihoods and environment (Gamu & Soendergaard, 2024; Wolters & Brusselaers, 2024).\n\n4. **Economic Inequality**: There is a perceived disparity in benefits from mining activities, where concession owners profit significantly while workers face poor working conditions and low compensation (Cuya et al., 2021). This economic inequality can exacerbate tensions within communities.\n\n5. **Public Health Risks**: The adverse effects of mining extend to public health, with increased risks associated with pollution and environmental degradation impacting community well-being (Wolters & Brusselaers, 2024).\n\nThese impacts illustrate the complex interplay between mining activities and their socio-environmental consequences, highlighting the need for sustainable practices and effective governance in the mining sector.\n\n**References**:\n- Cuya, A., Glikman, J. A., Groenendijk, J., Macdonald, D. W., Swaisgood, R. R., & Barocas, A. (2021). Socio-environmental perceptions and barriers to conservation engagement among artisanal small-scale gold mining communities in Southeastern Peru. *Global Ecology and Conservation*, 31, e01816.\n- Gamu, J. K., & Soendergaard, N. (2024). Governance capture and socio-environmental conflict: A critical political economy of the global mining industry's prior consultation regime. *Review of International Political Economy*.\n- Mestanza-Ram\u00f3n, C., Cuenca-Cumbicus, J., D'Orio, G., Flores-Toala, J., Segovia-C\u00e1ceres, S., Bonilla-Bonilla, A., & Straface, S. (2022). Gold Mining in the Amazon Region of Ecuador: History and a Review of Its Socio-Environmental Impacts. *Land*, 11(221).\n- Wolters, L., & Brusselaers, J. (2024). The energy transition paradox: How lithium extraction puts pressure on environment, society, and politics. *The Extractive Industries and Society*, 19, 101498.",
+        "chunks_used": 5
+    },
+    {
+        "id": "q14",
+        "type": "synthesis",
+        "question": "What is the relationship between climate change policies and local environmental conflicts as discussed in the papers?",
+        "expected_mention": "energy transition paradox, land use changes",
+        "answer": "The relationship between climate change policies and local environmental conflicts, as discussed in the provided papers, highlights a complex interplay where local campaigns often struggle to gain national attention despite their significance. Local environmental activists frequently face challenges in securing redress for their grievances at local levels while attempting to elevate their concerns to broader agendas. However, some campaigns succeed in transcending local issues by framing them as translocal concerns and networking with others who share similar grievances (Rootes, 2013).\n\nThe rise of climate change as a central theme in environmentalism has provided local campaigners with a new framework that can bridge local, national, and global issues. This has been particularly effective for campaigns against infrastructure projects like road-building and waste incineration, where climate change arguments can resonate on a larger scale (Rootes, 2013). Nonetheless, the effectiveness of climate change framing varies among different campaigns; for instance, while it has bolstered anti-airport and anti-road campaigns, it has been less advantageous for those opposing waste incineration due to conflicting narratives about the environmental benefits of such projects (Rootes, 2013).\n\nMoreover, the literature suggests that climate change policies can influence local conflicts by shaping the socio-economic and political contexts in which these conflicts occur. Research indicates that socio-economic conditions and political contexts are often more critical than climatic conditions in determining armed conflict risks (Ide et al., 2023). Thus, while climate change policies aim to address environmental issues, their implementation can also intersect with local conflicts, particularly when they are perceived as favoring certain groups or interests over others (Ide et al., 2023).\n\nIn summary, climate change policies can both stimulate local environmental activism and complicate local conflicts, depending on how these policies are framed and the socio-political contexts in which they are enacted. \n\nReferences:\nIde, T., Johnson, M. F., Barnett, J., Krampe, F., Le Billon, P., Maertens, L., von Uexkull, N., & V\u00e9lez-Torres, I. (2023). The Future of Environmental Peace and Conflict Research. *Environmental Politics*.\n\nRootes, C. (2013). From local conflict to national issue: when and how environmental campaigns succeed in transcending the local. *Environmental Politics*.",
+        "chunks_used": 5
+    },
+    {
+        "id": "q15",
+        "type": "synthesis",
+        "question": "How does the corporate approach to Social Responsibility (CSR) interact with socio-environmental conflicts?",
+        "expected_mention": "ill-equipped to quell conflict, needs balance of interests",
+        "answer": "The corporate approach to Corporate Social Responsibility (CSR) interacts with socio-environmental conflicts in several significant ways. Firstly, CSR is often deployed as a strategy to mitigate the negative impacts of extractive activities on local communities and ecosystems. It is understood as a means for corporations to engage in local development initiatives, collaborating with governments and civil society to foster a positive image and build trust within the communities they operate (Z\u00e1rate-Rueda et al., 2021).\n\nHowever, the effectiveness of CSR in addressing socio-environmental conflicts is complex and can be problematic. The study highlights that CSR strategies may sometimes be perceived as superficial or limited, failing to adequately address the deep-rooted social and environmental issues at stake. For instance, some companies may engage in CSR as a form of compensation or social investment without genuinely involving communities in decision-making processes, which can lead to further tensions (Z\u00e1rate-Rueda et al., 2021). \n\nMoreover, the concept of the Social License to Operate (SLO) is crucial in this context, as it reflects the need for companies to gain tacit or explicit permission from stakeholders to conduct their operations. The approval or rejection of the SLO can trigger socio-environmental conflicts, indicating that CSR efforts must be aligned with the social, economic, cultural, and political realities of the communities affected (Z\u00e1rate-Rueda et al., 2021).\n\nIn summary, while CSR has the potential to play a constructive role in managing socio-environmental conflicts, its implementation often requires deeper engagement with local communities and a commitment to addressing the underlying issues related to human rights and environmental sustainability (Z\u00e1rate-Rueda et al., 2021). \n\nReference:\nZ\u00e1rate-Rueda, R., V\u00e9lez-Hern\u00e1ndez, C. L., & Caballero-M\u00e1rquez, J. A. (2021). Socio-environmental conflicts resulting from extractive activities in Latin America and Corporate Social Responsibility.",
+        "chunks_used": 5
+    },
+    {
+        "id": "q16",
+        "type": "factual",
+        "question": "Who authored the 2023 paper on 'The Future of Environmental Peace and Conflict Research'?",
+        "expected_mention": "Tobias Ide",
+        "answer": "The 2023 paper titled \"The Future of Environmental Peace and Conflict Research\" was authored by Tobias Ide, McKenzie F. Johnson, Jon Barnett, Florian Krampe, Philippe Le Billon, Lucile Maertens, Nina von Uexkull, and Irene V\u00e9lez-Torres (Ide et al., 2023). \n\nReference:\nIde, T., Johnson, M. F., Barnett, J., Krampe, F., Le Billon, P., Maertens, L., von Uexkull, N., & V\u00e9lez-Torres, I. (2023). The Future of Environmental Peace and Conflict Research. *Environmental Politics*, 32(6), 1077-1103. https://doi.org/10.1080/09644016.2022.2156174",
+        "chunks_used": 5
+    },
+    {
+        "id": "q17",
+        "type": "analytical",
+        "question": "What does the 'politics of facts' refer to in local environmental conflicts?",
+        "expected_mention": "politicisation of expertise",
+        "answer": "The 'politics of facts' in local environmental conflicts refers to the complex interplay between expertise, political interests, and values in the context of contentious policymaking. It highlights how scientific knowledge, which is traditionally viewed as objective and authoritative, becomes politicized and contested within environmental controversies. This politicization occurs as expertise is increasingly sought for policy-making while simultaneously being challenged by various stakeholders, leading to a situation where facts gain political salience in ways that diverge from traditional understandings. The concept underscores that the relationship between expertise and politics is not linear, as politicization can coexist with depoliticization, resulting in a nuanced and entangled landscape of environmental decision-making (Pellizzoni, 2011). \n\nReference:\nPellizzoni, L. (2011). The politics of facts: local environmental conflicts and expertise. *Environmental Politics*, 20(6), 765\u2013785. http://dx.doi.org/10.1080/09644016.2011.617164",
+        "chunks_used": 5
+    },
+    {
+        "id": "q18",
+        "type": "analytical",
+        "question": "How do local environmental campaigns succeed in transcending the local level according to Christopher Rootes?",
+        "expected_mention": "networking with others, non-local actors",
+        "answer": "According to Christopher Rootes (2013), local environmental campaigns succeed in transcending the local level by framing their concerns as translocal issues and networking with others who share similar grievances. This process often involves collaboration with non-local actors, particularly national environmental non-governmental organizations (NGOs), which can provide support when the issues align with problematic government policies and are nationally salient. Local campaigners may initially seek assistance tactically to achieve local aims, but through interaction with broader networks, they can develop a more universal perspective on their concerns, facilitating a \"scale shift\" from local to national or even transnational levels (Rootes, 2013). \n\nRootes emphasizes that the absence of clear national policy can impede the mobilization of local grievances beyond the local level, and that successful campaigns often require the issues to be inscribed in salient national policy or aligned with the priorities of national NGOs (Rootes, 2013). \n\nReference:\nRootes, C. (2013). From local conflict to national issue: when and how environmental campaigns succeed in transcending the local. *Environmental Politics*, 22(1), 95-114. http://dx.doi.org/10.1080/09644016.2013.755791",
+        "chunks_used": 5
+    },
+    {
+        "id": "q19",
+        "type": "edge_case",
+        "question": "What is the primary cause of traffic jams in New York City?",
+        "expected_mention": "cannot find this information",
+        "answer": "I cannot find this information in the provided papers.",
+        "chunks_used": 5
+    },
+    {
+        "id": "q20",
+        "type": "edge_case",
+        "question": "Could you provide a detailed technical analysis of the Apollo 11 moon landing trajectory?",
+        "expected_mention": "cannot find this information",
+        "answer": "I cannot find this information in the provided papers.",
+        "chunks_used": 5
+    }
+]

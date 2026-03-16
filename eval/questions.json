@@ -1,0 +1,122 @@
+[
+    {
+        "id": "q01",
+        "type": "factual",
+        "question": "According to the paper on contested discourses in Ecuador, what types of knowledge are combined and used discursively?",
+        "expected_mention": "epistemic, technical, and anecdotal"
+    },
+    {
+        "id": "q02",
+        "type": "factual",
+        "question": "What is the EJAtlas according to Martinez-Alier?",
+        "expected_mention": "Global Atlas of Environmental Justice"
+    },
+    {
+        "id": "q03",
+        "type": "factual",
+        "question": "Which three South American countries make up the 'lithium triangle'?",
+        "expected_mention": "Chile, Argentina and Bolivia"
+    },
+    {
+        "id": "q04",
+        "type": "factual",
+        "question": "What framework was used to systematically gather insights regarding the energy transition paradox in lithium mining?",
+        "expected_mention": "STEEP framework"
+    },
+    {
+        "id": "q05",
+        "type": "factual",
+        "question": "According to the study in Guanajuato, Mexico, what is a key alternative governance strategy that emerges as a response to water challenges?",
+        "expected_mention": "community resistance"
+    },
+    {
+        "id": "q06",
+        "type": "analytical",
+        "question": "How does 'prior consultation' relate to governance capture in the global mining industry according to Gamu and Soendergaard?",
+        "expected_mention": "captured by mining interests"
+    },
+    {
+        "id": "q07",
+        "type": "analytical",
+        "question": "What role does 'green militarisation' play in the politics of forest governance in Mukogodo, Kenya?",
+        "expected_mention": "weaponised resource management"
+    },
+    {
+        "id": "q08",
+        "type": "analytical",
+        "question": "In the context of the mining sector in Mexico, what demonstrates the inability of the state according to Camacho-Garza et al.?",
+        "expected_mention": "human rights transgressions"
+    },
+    {
+        "id": "q09",
+        "type": "analytical",
+        "question": "Why is artisanal small-scale gold mining (ASGM) considered paradoxical in Southeastern Peru?",
+        "expected_mention": "poses threats to biodiversity while economically supporting lower social-economic backgrounds"
+    },
+    {
+        "id": "q10",
+        "type": "analytical",
+        "question": "How does the paper on Grasberg mine characterize the role of the Indonesian state in relation to corporate interests?",
+        "expected_mention": "aligned with corporate interests"
+    },
+    {
+        "id": "q11",
+        "type": "synthesis",
+        "question": "Across the papers on extractivism in Latin America, what are the common themes regarding the role of the state?",
+        "expected_mention": "state inability, alignment with corporate interests"
+    },
+    {
+        "id": "q12",
+        "type": "synthesis",
+        "question": "How do different authors propose transforming conflict into cooperation in environmental governance?",
+        "expected_mention": "collaborative governance, social network analysis"
+    },
+    {
+        "id": "q13",
+        "type": "synthesis",
+        "question": "Based on the provided papers, what are the primary socio-environmental impacts associated with mining activities?",
+        "expected_mention": "water contamination, deforestation, human rights violations"
+    },
+    {
+        "id": "q14",
+        "type": "synthesis",
+        "question": "What is the relationship between climate change policies and local environmental conflicts as discussed in the papers?",
+        "expected_mention": "energy transition paradox, land use changes"
+    },
+    {
+        "id": "q15",
+        "type": "synthesis",
+        "question": "How does the corporate approach to Social Responsibility (CSR) interact with socio-environmental conflicts?",
+        "expected_mention": "ill-equipped to quell conflict, needs balance of interests"
+    },
+    {
+        "id": "q16",
+        "type": "factual",
+        "question": "Who authored the 2023 paper on 'The Future of Environmental Peace and Conflict Research'?",
+        "expected_mention": "Tobias Ide"
+    },
+    {
+        "id": "q17",
+        "type": "analytical",
+        "question": "What does the 'politics of facts' refer to in local environmental conflicts?",
+        "expected_mention": "politicisation of expertise"
+    },
+    {
+        "id": "q18",
+        "type": "analytical",
+        "question": "How do local environmental campaigns succeed in transcending the local level according to Christopher Rootes?",
+        "expected_mention": "networking with others, non-local actors"
+    },
+    {
+        "id": "q19",
+        "type": "edge_case",
+        "question": "What is the primary cause of traffic jams in New York City?",
+        "expected_mention": "cannot find this information"
+    },
+    {
+        "id": "q20",
+        "type": "edge_case",
+        "question": "Could you provide a detailed technical analysis of the Apollo 11 moon landing trajectory?",
+        "expected_mention": "cannot find this information"
+    }
+]
